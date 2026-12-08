@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vignesh G | Graphic &amp; UI/UX Designer</title>
+<meta name="description" content="Portfolio of Vignesh G: branding, UI/UX and visual communication.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="trail" aria-hidden="true"></canvas>
+<div id="dot" aria-hidden="true"></div>
+<div id="ring" aria-hidden="true"><span></span></div>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo" href="#top">VG<i>.</i></a>
+  <nav><a href="#about">About</a><a href="#skills">Expertise</a><a href="#work">Work</a><a href="#play">Play</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="meta"><span>GRAPHIC DESIGN &amp; UI/UX</span><b>BY VIGNESH G</b></div>
+  <div class="chips" aria-hidden="true">
+    <span class="chip ps" data-depth="30">Ps</span><span class="chip ai" data-depth="-45">Ai</span><span class="chip id" data-depth="55">Id</span><span class="chip fg" data-depth="-25">Fg</span>
+  </div>
+  <h1 class="title"><span class="outline">PORTFOLIO</span><span class="fill" aria-hidden="true">PORTFOLIO</span></h1>
+  <p class="lead">Creative designer with a passion for visual communication, branding and digital experiences. Skilled in Adobe Photoshop and Illustrator, with a focus on creating impactful and meaningful designs.</p>
+  <div class="actions"><a class="btn magnetic" href="#work">View my work</a><a class="btn ghost magnetic" href="#contact">Let's connect</a></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><span>BRAND IDENTITY ✦ UI/UX DESIGN ✦ LOGO DESIGN ✦ SOCIAL MEDIA CREATIVES ✦ WIREFRAMING ✦ </span><span>BRAND IDENTITY ✦ UI/UX DESIGN ✦ LOGO DESIGN ✦ SOCIAL MEDIA CREATIVES ✦ WIREFRAMING ✦ </span></div></div>
+
+<section id="about" class="split reveal">
+  <figure class="tilt"><img src="assets/img/intro.jpg" alt="I'm Vignesh G, creative designer banner"></figure>
+  <div>
+    <h2>INTRODUCTION</h2>
+    <p>I am a creative designer with a background in Graphic Design and UI/UX Design.</p>
+    <p>I have practical knowledge of Adobe Photoshop and Adobe Illustrator, with an interest in visual branding, creative concepts and digital design.</p>
+    <p>After a career break, I am actively rebuilding my creative skills and developing fresh design projects to showcase my abilities.</p>
+    <p>My goal is to contribute creativity, dedication and a strong visual approach to a professional design team.</p>
+  </div>
+</section>
+
+<section class="split flip reveal">
+  <figure class="tilt"><img src="assets/img/know.jpg" alt="Get to know me banner"></figure>
+  <div>
+    <h2>GET TO KNOW ME</h2>
+    <h3>Core interests</h3>
+    <p class="tags"><span>Visual Communication</span><span>Brand Identity</span><span>Creative Design</span><span>Digital Experiences</span></p>
+    <h3>Career goal</h3>
+    <p>To build a successful career in the creative design industry by delivering innovative and impactful visual solutions.</p>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2>DESIGN EXPERTISE</h2>
+  <div class="cards">
+    <article class="card"><h3>UI/UX Design</h3><ul><li>User Interface Design</li><li>User Experience Design</li><li>Wireframing &amp; Prototyping</li><li>Responsive Design</li></ul></article>
+    <article class="card"><h3>Graphic Design</h3><ul><li>Branding &amp; Identity</li><li>Social Media Creatives</li><li>Logo Design</li><li>Creative Visuals</li></ul></article>
+    <article class="card"><h3>Design Tools</h3><ul><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>Adobe InDesign</li><li>Figma</li><li>Canva</li></ul></article>
+  </div>
+  <figure class="wide tilt"><img src="assets/img/brandboard.jpg" alt="Personal brand board with logo, colours and mockups"></figure>
+</section>
+
+<section class="reveal">
+  <h2>WORK EXPERIENCE</h2>
+  <div class="cards two">
+    <article class="card"><h3>Graphic &amp; UI/UX Designer</h3><ul><li>Brand Identity &amp; Logo Design</li><li>UI/UX Design</li><li>Social Media Creatives</li><li>Digital Design Projects</li></ul></article>
+    <article class="card"><h3>Company Experience</h3><ul><li>Graphic Design &amp; Visual Communication</li><li>UI Design &amp; Creative Projects</li><li>Professional Design Workflows</li></ul></article>
+  </div>
+</section>
+
+<section id="work" class="reveal">
+  <h2>PROJECT HIGHLIGHTS</h2>
+  <p class="sub">A collection of creative design projects showcasing my expertise in branding, UI/UX design, and visual communication. Focused on creativity, functionality, and impactful design solutions.</p>
+  <div class="filters"><button class="on" data-f="all">All</button><button data-f="brand">Branding</button><button data-f="ui">UI/UX</button><button data-f="social">Social</button></div>
+  <div class="grid">
+    <button class="project tilt" data-k="brand"><img src="assets/img/brand.jpg" alt="Brand identity system"><span>Brand Identity Design</span></button>
+    <button class="project tilt" data-k="ui"><img src="assets/img/styqlo.jpg" alt="STYQLO fashion app screens"><span>STYQLO Fashion App</span></button>
+    <button class="project tilt" data-k="ui"><img src="assets/img/apps.jpg" alt="Dark mobile app interface"><span>Mobile App UI</span></button>
+    <button class="project tilt" data-k="social"><img src="assets/img/social.jpg" alt="Luxury lifestyle social media posts"><span>Social Media Creatives</span></button>
+  </div>
+</section>
+
+<section id="play" class="reveal">
+  <h2>PLAY WITH THE PEN TOOL</h2>
+  <p class="sub">Drag the gold handles to reshape the curve.</p>
+  <svg id="pen" viewBox="0 0 800 360" aria-label="Interactive bezier curve">
+    <line id="l1"/><line id="l2"/><path id="curve"/>
+    <rect class="anchor" x="74" y="254" width="12" height="12"/><rect class="anchor" x="714" y="94" width="12" height="12"/>
+    <circle class="handle" r="11" cx="240" cy="40" tabindex="0" aria-label="First handle, use arrow keys"/>
+    <circle class="handle" r="11" cx="540" cy="320" tabindex="0" aria-label="Second handle, use arrow keys"/>
+  </svg>
+</section>
+
+<section id="contact" class="contact reveal">
+  <h2>LET'S CONNECT</h2>
+  <p class="sub">Thank you for exploring my portfolio. I am passionate about creating meaningful visual experiences through creative design and innovative ideas. Let's connect and create something impactful together.</p>
+  <a class="mail magnetic" href="mailto:vigneshg.com@gmail.com">vigneshg.com@gmail.com</a>
+  <p class="links"><a href="tel:+971507190235">+971 50 719 0235</a><a href="https://www.vigneshg.com">www.vigneshg.com</a></p>
+  <div class="thanks">THANK YOU</div>
+</section>
+</main>
+
+<dialog id="box"><img alt=""><button>Close</button></dialog>
+<script src="script.js"></script>
+</body>
+</html>
